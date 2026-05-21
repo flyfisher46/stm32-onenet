@@ -1,0 +1,14 @@
+根据token生成指南.png可以知道et和key是什么，res是固定格式的 ->    products/产品id/devices/设备名称（设备id） <-这段就是固定格式的内容，然后generate生成一大段的token即可
+这是我的token：version=2018-10-31&res=products%2FWR6e8f4nNu%2Fdevices%2Fstm32_dht11_001&et=2524579200&method=md5&sign=R9M2fyNKJfbpa1tm1b80EA%3D%3D，token的格式也是固定的，固定格式的链接https://iot.10086.cn/doc/aiot/fuse/detail/919
+
+我用的固件版本放在文件夹里面 2.2.0主要是 AT+GMR可以查询自己的版本，版本低的不支持AT+MQTT的指令，需要重新烧录固件，也是来自b站的一个博主壹知半解，视频链接【esp-01s烧录mqtt固件教程，一个视频教会你！】https://www.bilibili.com/video/BV1BPA5zoEcG?vd_source=c9d3e8de7eb851710d7bbf83e5997e5a
+
+创建onenet的设备可以跟着ai来，ai会一步步教学，跟着就不会出错
+
+另外可以去了解一下EMQX和MQTTX这两个，EMQX是一个线上的免费服务器，MQTTX则是类似ESP8266这样的客户端，订阅者或者发布者，就是MQTT协议里面的成员，EMQX里面有基于TCP的，但是需要收钱，免费使用的MQTT基于TSL是ESP8266这个版本固件不支持的，但是MQTTX是可以连接的，具体可以去看手册
+
+代码里面主要修改引脚，WIFI名字等就好，里面有MQTT_config，esp8266.h以及dht11.h这些里面的宏修改下即可，代码主题逻辑没有错误的，但是细节处不再完善
+
+报文也就是ESP8266通信的内容的固定格式，链接https://iot.10086.cn/doc/aiot/fuse/detail/922，内容是这种$sys/WR6e8f4nNu/stm32_dht11_001/thing/property/post，
+先发这个AT+MQTTPUBRAW=0,"$sys/WR6e8f4nNu/stm32_dht11_001/thing/property/post",96,0,0，这个是发送主题的消息，96其实是指后期的消息内容的长度
+再发这个{"id":"123","version":"1.0","params":{"temperature":{"value":25.5},"humidity":{"value":60.0}}}，这个是消息内容

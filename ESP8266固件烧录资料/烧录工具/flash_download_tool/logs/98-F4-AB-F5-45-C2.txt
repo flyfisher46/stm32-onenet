@@ -1,0 +1,989 @@
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-10:34
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+com closed
+Total use time: 1 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-10:34
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+
+Leaving...
+com closed
+Total use time: 2 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-10:46
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+com closed
+Total use time: 1 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-10:47
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+
+Leaving...
+com closed
+Total use time: 2 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-10:55
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+
+Leaving...
+com closed
+Total use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-11:04
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+com closed
+Total use time: 1 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-11:04
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+address/file: 0 <_io.BufferedReader name='D:\\jieya\\flash_download_tool\\flash_download_tool\\dl_temp\\bin_tmp\\downloadPanel1\\（1471）ESP8266-AT-1M.bin_rep'>
+Wrote 1048576 bytes at 0x00000000 in 47.1 seconds (effective 177.9 kbit/s)...
+File: D:\jieya\flash_download_tool\flash_download_tool\dl_temp\bin_tmp\downloadPanel1\（1471）ESP8266-AT-1M.bin
+File  md5: e178f5d36f9e91f72ab094e7f1ea663e
+Flash md5: e178f5d36f9e91f72ab094e7f1ea663e
+Hash of data verified.
+
+Leaving...
+com closed
+Total use time: 49 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-11:28
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+com closed
+Total use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-11:28
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+address/file: 0 <_io.BufferedReader name='D:\\jieya\\flash_download_tool\\flash_download_tool\\dl_temp\\bin_tmp\\downloadPanel1\\（1112）ESP8266-4M.bin_rep'>
+Wrote 4194304 bytes at 0x00000000 in 53.4 seconds (effective 628.5 kbit/s)...
+File: D:\jieya\flash_download_tool\flash_download_tool\dl_temp\bin_tmp\downloadPanel1\（1112）ESP8266-4M.bin
+File  md5: 003d0ba8cc0f043a6aea0eb09ab09929
+Flash md5: 2c6004bb44d86a77ed7f589c06b6460a
+MD5 of file does not match data in flash!
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-11:30
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+com closed
+Total use time: 1 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-11:31
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+address/file: 0 <_io.BufferedReader name='D:\\jieya\\flash_download_tool\\flash_download_tool\\dl_temp\\bin_tmp\\downloadPanel1\\（1112）ESP8266-4M.bin_rep'>
+Wrote 4194304 bytes at 0x00000000 in 53.1 seconds (effective 631.5 kbit/s)...
+File: D:\jieya\flash_download_tool\flash_download_tool\dl_temp\bin_tmp\downloadPanel1\（1112）ESP8266-4M.bin
+File  md5: 003d0ba8cc0f043a6aea0eb09ab09929
+Flash md5: 2c6004bb44d86a77ed7f589c06b6460a
+MD5 of file does not match data in flash!
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-11:32
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+com closed
+Total use time: 0 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260318-11:32
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+address/file: 0 <_io.BufferedReader name='D:\\jieya\\flash_download_tool\\flash_download_tool\\dl_temp\\bin_tmp\\downloadPanel1\\（1471）ESP8266-AT-1M.bin_rep'>
+Wrote 1048576 bytes at 0x00000000 in 47.1 seconds (effective 178.0 kbit/s)...
+File: D:\jieya\flash_download_tool\flash_download_tool\dl_temp\bin_tmp\downloadPanel1\（1471）ESP8266-AT-1M.bin
+File  md5: e178f5d36f9e91f72ab094e7f1ea663e
+Flash md5: e178f5d36f9e91f72ab094e7f1ea663e
+Hash of data verified.
+
+Leaving...
+com closed
+Total use time: 49 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260319-12:42
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+com closed
+Total use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260319-12:42
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+address/file: 0 <_io.BufferedReader name='D:\\jieya\\flash_download_tool\\flash_download_tool\\dl_temp\\bin_tmp\\downloadPanel1\\（1471）ESP8266-AT-1M.bin_rep'>
+Wrote 1048576 bytes at 0x00000000 in 47.0 seconds (effective 178.4 kbit/s)...
+File: D:\jieya\flash_download_tool\flash_download_tool\dl_temp\bin_tmp\downloadPanel1\（1471）ESP8266-AT-1M.bin
+File  md5: e178f5d36f9e91f72ab094e7f1ea663e
+Flash md5: e178f5d36f9e91f72ab094e7f1ea663e
+Hash of data verified.
+
+Leaving...
+com closed
+Total use time: 48 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260319-12:55
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+com closed
+Total use time: 2 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260319-12:55
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+address/file: 0 <_io.BufferedReader name='D:\\jieya\\ESP8266固件烧录资料\\烧录工具\\flash_download_tool\\dl_temp\\bin_tmp\\downloadPanel1\\（1471）ESP8266-AT-1M.bin_rep'>
+Wrote 1048576 bytes at 0x00000000 in 47.1 seconds (effective 178.2 kbit/s)...
+File: D:\jieya\ESP8266固件烧录资料\烧录工具\flash_download_tool\dl_temp\bin_tmp\downloadPanel1\（1471）ESP8266-AT-1M.bin
+File  md5: e178f5d36f9e91f72ab094e7f1ea663e
+Flash md5: e178f5d36f9e91f72ab094e7f1ea663e
+Hash of data verified.
+
+Leaving...
+com closed
+Total use time: 49 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260319-13:51
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+com closed
+Total use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260319-13:52
+Connect baud: 115200
+Com:COM6
+connecting...
+0x3ff00050: c25c0000
+0x3ff00054: 0200f545
+0x3ff00058: 4600b000
+0x3ff0005c: 0098f4ab
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 70
+target crc val: 70
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 92
+target crc val: 92
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:C25C0000
+    REG1:0200F545
+    REG2:4600b000
+    REG3:0098F4AB
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 98 f4 ab f5 45 c2CUSTOM_ID: 04 60 00 00 00 05 C0 00 
+MAC AP : 9A-F4-AB-F5-45-C2
+MAC STA: 98-F4-AB-F5-45-C2
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+address/file: 0 <_io.BufferedReader name='D:\\jieya\\ESP8266固件烧录资料\\烧录工具\\flash_download_tool\\dl_temp\\bin_tmp\\downloadPanel1\\（1471）ESP8266-AT-1M.bin_rep'>
+Wrote 1048576 bytes at 0x00000000 in 47.0 seconds (effective 178.3 kbit/s)...
+File: D:\jieya\ESP8266固件烧录资料\烧录工具\flash_download_tool\dl_temp\bin_tmp\downloadPanel1\（1471）ESP8266-AT-1M.bin
+File  md5: e178f5d36f9e91f72ab094e7f1ea663e
+Flash md5: e178f5d36f9e91f72ab094e7f1ea663e
+Hash of data verified.
+
+Leaving...
+com closed
+Total use time: 48 s
+Download result: PASS
+*************************** END ****************************
+

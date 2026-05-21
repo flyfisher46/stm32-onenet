@@ -1,0 +1,107 @@
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260509-11:16
+Connect baud: 115200
+Com:COM4
+connecting...
+0x3ff00050: cc260000
+0x3ff00054: 0200765a
+0x3ff00058: 0700b000
+0x3ff0005c: 00807d3a
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 7
+target crc val: 7
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 38
+target crc val: 38
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:CC260000
+    REG1:0200765A
+    REG2:0700b000
+    REG3:00807D3A
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 80 7d 3a 76 5a ccCUSTOM_ID: 00 70 00 00 00 02 60 00 
+MAC AP : 82-7D-3A-76-5A-CC
+MAC STA: 80-7D-3A-76-5A-CC
+manufacturer_id: 0x68
+device_id: 0x4014
+com closed
+Total use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+Chip: ESP8266
+Download mode: uart
+Start time: 20260509-11:16
+Connect baud: 115200
+Com:COM4
+connecting...
+0x3ff00050: cc260000
+0x3ff00054: 0200765a
+0x3ff00058: 0700b000
+0x3ff0005c: 00807d3a
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 7
+target crc val: 7
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 38
+target crc val: 38
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:CC260000
+    REG1:0200765A
+    REG2:0700b000
+    REG3:00807D3A
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ 80 7d 3a 76 5a ccCUSTOM_ID: 00 70 00 00 00 02 60 00 
+MAC AP : 82-7D-3A-76-5A-CC
+MAC STA: 80-7D-3A-76-5A-CC
+manufacturer_id: 0x68
+device_id: 0x4014
+fs:0x400000
+address/file: 0 <_io.BufferedReader name='E:\\learning\\野火stm32\\esp8266手册\\ESP8266固件烧录资料\\ESP8266固件烧录资料\\烧录工具\\flash_download_tool\\dl_temp\\bin_tmp\\downloadPanel1\\（1471）ESP8266-AT-1M.bin_rep'>
+Wrote 1048576 bytes at 0x00000000 in 47.4 seconds (effective 176.8 kbit/s)...
+File: E:\learning\野火stm32\esp8266手册\ESP8266固件烧录资料\ESP8266固件烧录资料\烧录工具\flash_download_tool\dl_temp\bin_tmp\downloadPanel1\（1471）ESP8266-AT-1M.bin
+File  md5: e178f5d36f9e91f72ab094e7f1ea663e
+Flash md5: e178f5d36f9e91f72ab094e7f1ea663e
+Hash of data verified.
+
+Leaving...
+com closed
+Total use time: 51 s
+Download result: PASS
+*************************** END ****************************
+
