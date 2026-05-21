@@ -1,0 +1,123 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¶ÃVision V5.24.2.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: ÈŸ◊” ÈŸ◊”¥Ú∞‹µ∞Ã¢, µ∞Ã¢, LIC=TIVNB-2NASU-56LQ2-9N1S1-FB8KP-L6EZC
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.24.1
+Toolchain Path:  D:\C51\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.24.1
+Dialog DLL:      DCM.DLL V1.16.0.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.1.0
+Dialog DLL:      TCM.DLL V1.32.0.0
+ 
+<h2>Project:</h2>
+E:\STM32cubeMX\MQTT_DHT11_OLED\MDK-ARM\MQTT_DHT11.uvprojx
+Project File Date:  05/11/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\C51\ARM\ARMCC\Bin'
+Build target 'MQTT_DHT11'
+assembling startup_stm32f103xb.s...
+compiling stm32f1xx_hal_tim_ex.c...
+Fatal error: C3900U: Unrecognized option '--ro-base'.
+Fatal error: C3900U: Unrecognized option '--rw-base'.
+Fatal error: C3900U: Unrecognized option '--first'.
+Fatal error: C3900U: Unrecognized option '--last'.
+compiling stm32f1xx_hal_tim.c...
+Fatal error: C3900U: Unrecognized option '--ro-base'.
+Fatal error: C3900U: Unrecognized option '--rw-base'.
+Fatal error: C3900U: Unrecognized option '--first'.
+compiling tim.c...
+Fatal error: C3900U: Unrecognized option '--ro-base'.
+Fatal error: C3900U: Unrecognized option '--rw-base'.
+compiling iic.c...
+compiling dht11.c...
+compiling stm32f1xx_hal.c...
+compiling bsp_fonts.c...
+compiling esp8266.c...
+compiling stm32f1xx_hal_rcc_ex.c...
+compiling stm32f1xx_hal_gpio_ex.c...
+compiling stm32f1xx_it.c...
+compiling dma.c...
+compiling main.c...
+compiling stm32f1xx_hal_gpio.c...
+compiling stm32f1xx_hal_msp.c...
+compiling gpio.c...
+compiling usart.c...
+../Core/Src/usart.c(26): warning:  #223-D: function "Error_Handler" declared implicitly
+          Error_Handler();
+../Core/Src/usart.c(40): warning:  #223-D: function "Error_Handler" declared implicitly
+          Error_Handler();
+../Core/Src/usart.c(129): warning:  #1-D: last line of file ends without a newline
+  }
+../Core/Src/usart.c: 3 warnings, 0 errors
+compiling oled.c...
+..\Core\Src\oled.c(24): warning:  #223-D: function "printf" declared implicitly
+  printf("OLED_WriteByte ÂÜ?ÂÖ?Â§?Ë¥?Ôº?cmd=0x%02X byte=0x%02X\r\n", cmd, byte);
+..\Core\Src\oled.c(33): warning:  #223-D: function "printf" declared implicitly
+  		printf("OLED_WriteBuffer Êï?Êç?Ëø?Èï?(%u)\r\n", num);
+..\Core\Src\oled.c(37): warning:  #223-D: function "memcpy" declared implicitly
+  	memcpy(&buf[1],buffer,num);
+..\Core\Src\oled.c(43): warning:  #223-D: function "printf" declared implicitly
+      printf("OLED_WriteBuffer ÂÜ?ÂÖ?Â§?Ë¥?Ôº?cmd=0x%02X len=%u\r\n", cmd, num);
+..\Core\Src\oled.c(60): warning:  #223-D: function "memset" declared implicitly
+      memset(data_buffer_temp, fill_data, 128);
+..\Core\Src\oled.c(249): warning:  #223-D: function "sprintf" declared implicitly
+      sprintf(temp_str, "%.1f", temp);
+..\Core\Src\oled.c(257): warning:  #223-D: function "strlen" declared implicitly
+      OLED_ShowString_F8X16(y, x + 4 + strlen(temp_str), (uint8_t*)"C");
+..\Core\Src\oled.c(273): warning:  #223-D: function "sprintf" declared implicitly
+      sprintf(humi_str, "%.1f", humi);
+..\Core\Src\oled.c(279): warning:  #223-D: function "strlen" declared implicitly
+      OLED_ShowString_F8X16(y, x + 4 + strlen(humi_str), (uint8_t*)"%");
+..\Core\Src\oled.c: 9 warnings, 0 errors
+compiling stm32f1xx_hal_rcc.c...
+compiling stm32f1xx_hal_flash.c...
+compiling stm32f1xx_hal_cortex.c...
+compiling stm32f1xx_hal_dma.c...
+compiling stm32f1xx_hal_exti.c...
+compiling stm32f1xx_hal_flash_ex.c...
+compiling stm32f1xx_hal_pwr.c...
+compiling system_stm32f1xx.c...
+compiling stm32f1xx_hal_uart.c...
+compiling stm32f1xx_hal_i2c.c...
+linking...
+Program Size: Code=13300 RO-data=2884 RW-data=32 ZI-data=2280  
+FromELF: creating hex file...
+"MQTT_DHT11\MQTT_DHT11.axf" - 0 Error(s), 12 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.0.1.pack
+                ARM.CMSIS.5.0.1
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.0.1
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F1xx_DFP.2.2.0.pack
+                Keil.STM32F1xx_DFP.2.2.0
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_MQTT_DHT11
+  D:\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include
+  D:\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.0.1
+Build Time Elapsed:  00:00:07
+</pre>
+</body>
+</html>

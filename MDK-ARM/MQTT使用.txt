@@ -1,0 +1,4 @@
+产品ID：WR6e8f4nNu
+设备密钥：M2QwZW4wb0owTDhaWHVlTFRVSnFCejR1bHJScUFhS0Q=
+设备名称：stm32_dht11_001
+产品密码：version=2018-10-31&res=products%2FWR6e8f4nNu%2Fdevices%2Fstm32_dht11_001&et=1809592590&method=md5&sign=wrQBPxz4v4E3ocGrAPrLJQ%3D%3D
